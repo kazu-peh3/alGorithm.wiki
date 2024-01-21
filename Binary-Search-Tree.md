@@ -27,3 +27,20 @@
 <div align="center">
   <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/e2261d08-e721-43e7-acac-411880a10b58">
 </div>
+
+# Binary Search Treeからの削除
+## ケース1: リーフノードの削除
+　リーフノードをそのまま削除
+<div align="center">
+  <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/e37532c0-55b2-4a08-a2bd-8c95da02b5bf">
+</div>
+
+## ケース2: 1つの子ノードを持つノードの削除
+ノードを削除して、子ノードと置き換える
+<div align="center">
+  <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/e37532c0-55b2-4a08-a2bd-8c95da02b5bf">
+</div>
+
+
+
+
