@@ -30,16 +30,25 @@
 
 # Binary Search Treeからの削除
 ## ケース1: リーフノードの削除
-　リーフノードをそのまま削除
+対象の　リーフノードをそのまま削除
 <div align="center">
   <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/e37532c0-55b2-4a08-a2bd-8c95da02b5bf">
 </div>
 
 ## ケース2: 1つの子ノードを持つノードの削除
-ノードを削除して、子ノードと置き換える
+対象のノードを削除して、子ノードと置き換える
 <div align="center">
-  <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/e37532c0-55b2-4a08-a2bd-8c95da02b5bf">
+  <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/c2a74e39-58a0-4ed7-a2f4-47d47f6b1b33">
 </div>
+
+## ケース3: 2つの子ノードを持つノードの削除
+対象のノードの右のサブツリー内の最小ノードを検索する(一番左側のノードが最小ノード)。対象ノードのキーを検索した最小ノードのキーに置き換える。最小ノードを削除する。
+*最小ノードの削除はケース1~2に応じて、再帰的に削除する。
+<div align="center">
+  <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/de00dd46-c8b9-4937-abdb-9cbf5b5f7c8d">
+</div>
+
+
 
 
 
