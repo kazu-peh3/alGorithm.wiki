@@ -48,6 +48,22 @@
   <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/de00dd46-c8b9-4937-abdb-9cbf5b5f7c8d">
 </div>
 
+# Binary Search Treeによる検索
+キーXを検索したい値として、ルートノードから始めます。
+
+1. 検索するキーとルートノードのキーを比較します。
+2. もし等しい場合、検索が完了です。もしXが小さい場合、左のサブツリーに進み、大きい場合は右のサブツリーに進みます。
+3. 上記のステップを、これ以上の探索ができなくなるまで繰り返します。
+4. 任意のイテレーションでキーが見つかればTrueを返し、そうでなければFalseを返します。
+
+<div align="center">
+  <img src="https://github.com/kazu-peh3/alGorithm/assets/19591345/520e178a-f124-42b6-b667-8c1de1a504e4">
+</div>
+
+平均計算量: $`O(\log n)`$  
+最悪計算量: $`O(n)`$
+
+
 
 
 
